@@ -1,0 +1,52 @@
+
+body {
+    font-family: "Lucida Console", "Courier New", monospace; 
+    background: linear-gradient(135deg, #f7e9f1, #ceb9f3); 
+    display: flex;   
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center; 
+    height: 100vh;   
+}
+
+h1 {
+    color: #482d77;  
+    margin-bottom: 30px;  
+}
+
+#app {
+    background: #fdfcfd;    
+    padding: 60px;          
+    border-radius: 50px;   
+    text-align: center;    
+    width: 320px; 
+    border: 2px solid #5f2e9b; 
+}
+
+input, select {
+    width: 75%;   
+    padding: 10px;     
+    margin: 10px 0;     
+    border: 1px solid #d6b8f5;  
+    background: #faf7ff;
+}
+
+
+button {
+    width: 90%;     
+    background: linear-gradient(135deg, #c79df7, #b97df1);
+    color: white;   
+    font-weight: bold; 
+    border: none; 
+    border-radius: 10px;
+}
+
+#result {
+    font-size: 19px;   
+    font-weight: bold; 
+    color: #6c4ba5;     
+    background: #f3e8fd;  
+    padding: 10px;     
+    border-radius: 10px; 
+    border: none;
+}
